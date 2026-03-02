@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium AI Micro-SaaS Landing Page Template built with HTML and Tailwind CSS. Perfect for solo founders launching AI tools.">
+
+    <meta name="keywords"
+        content="AI landing page template, SaaS template, Tailwind CSS template, HTML landing page, AI startup website">
+
+    <meta property="og:title" content="AI Micro SaaS Launch Template">
+    <meta property="og:description"
+        content="Launch your AI startup in 24 hours with this conversion-optimized template.">
+    <meta property="og:type" content="website">
+    <title>AI Micro SaaS Launch Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: "#0F0F0F",
+                        dark2: "#202020",
+                        primary: "#5DD62C",
+                        primaryDark: "#337418",
+                        light: "#F8F8F8"
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+<!-- Floating Animation -->
+<style>
+    @keyframes float {
+        0% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-15px);
+        }
+
+        100% {
+            transform: translateY(0px);
+        }
+    }
+</style>
+
+<body class="bg-dark text-light font-sans">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="fixed w-full z-50 bg-dark/80 backdrop-blur-lg border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="text-xl font-bold text-primary">AI Launch</h1>
+
+            <div class="hidden md:flex gap-8 items-center">
+                <a href="#features" class="block hover:text-primary">Features</a>
+                <a href="#pricing" class="hover:text-primary transition">Pricing</a>
+                <a href="#faq" class="hover:text-primary transition">FAQ</a>
+                <a href="#"
+                    class="bg-primary text-dark px-5 py-2 rounded-lg font-semibold hover:bg-primaryDark transition">
+                    Get Template
+                </a>
+            </div>
+
+            <!-- Mobile Button -->
+            <button id="menuBtn" class="md:hidden text-2xl">
+                ☰
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-6 pt-4 space-y-4 bg-dark2">
+            <a href="#features" class="block hover:text-primary">Features</a>
+            <a href="#pricing" class="block hover:text-primary">Pricing</a>
+            <a href="#faq" class="block hover:text-primary">FAQ</a>
+            <a href="#" class="block bg-primary text-dark px-5 py-2 rounded-lg font-semibold text-center">
+                Get Template
+            </a>
+        </div>
+    </nav>
+
+    <!-- =================  HERO ================= -->
+    <section class="relative min-h-screen flex items-center pt-24 md:pt-32 px-6 pb-20 md:pb-32 overflow-hidden">
+
+        <!-- Background Glow -->
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark2 to-dark"></div>
+        <div
+            class="absolute top-20 left-1/2 -translate-x-1/2 w-[400px] md:w-[600px] h-[400px] md:h-[600px] bg-primary/20 blur-[120px] rounded-full">
+        </div>
+
+        <!-- Grid Overlay -->
+        <div class="absolute inset-0 opacity-5"
+            style="background-image: radial-gradient(circle, #5DD62C 1px, transparent 1px); background-size: 40px 40px;">
+        </div>
+
+        <div class="relative max-w-7xl mx-auto grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="space-y-6 md:space-y-8">
+
+                <!-- Badge -->
+                <div
+                    class="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 text-primary px-4 py-2 rounded-full text-xs md:text-sm font-medium">
+                    Built for AI Micro-SaaS Founders
+                </div>
+
+                <!-- Headline -->
+                <h1
+                    class="text-3xl sm:text-4xl md:text-6xl font-extrabold leading-tight bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                    Launch Your AI Tool in 24 Hours — Without Hiring Designers
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-gray-400 text-base md:text-lg max-w-xl">
+                    A premium, conversion-optimized landing page template built specifically
+                    for AI Micro-SaaS founders who want users, not just traffic.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+
+                    <a href="#pricing" class="block w-full sm:w-auto text-center bg-gradient-to-r from-primary to-primaryDark 
+                           px-8 py-4 rounded-xl font-bold text-dark 
+                           transition duration-300 shadow-xl shadow-primary/30">
+                        🚀 Launch My AI Tool
+                    </a>
+
+                    <a href="#features" class="block w-full sm:w-auto text-center border border-gray-700 
+                           px-8 py-4 rounded-xl 
+                           hover:border-primary hover:text-primary 
+                           transition duration-300 backdrop-blur-sm">
+                        👀 View Live Demo
+                    </a>
+
+                </div>
+
+                <!-- Trust Line -->
+                <p class="text-xs md:text-sm text-gray-500 pt-2">
+                    Trusted by indie builders launching AI tools worldwide.
+                </p>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-3 pt-6 max-w-md">
+
+                    <div
+                        class="bg-dark2/60 backdrop-blur-md border border-gray-800 rounded-lg p-4 text-center hover:border-primary transition duration-300">
+                        <p
+                            class="text-xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent">
+                            1K+
+                        </p>
+                        <p class="text-gray-400 text-xs mt-1">
+                            Sold
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-dark2/60 backdrop-blur-md border border-gray-800 rounded-lg p-4 text-center hover:border-primary transition duration-300">
+                        <p
+                            class="text-xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent">
+                            24h
+                        </p>
+                        <p class="text-gray-400 text-xs mt-1">
+                            Launch
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-dark2/60 backdrop-blur-md border border-gray-800 rounded-lg p-4 text-center hover:border-primary transition duration-300">
+                        <p
+                            class="text-xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent">
+                            4.9★
+                        </p>
+                        <p class="text-gray-400 text-xs mt-1">
+                            Rating
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="relative order-first md:order-none mb-10 mt-10 md:mb-0">
+
+                <div
+                    class="absolute -inset-6 md:-inset-10 bg-gradient-to-r from-primary/40 to-primaryDark/30 blur-3xl rounded-3xl opacity-70 animate-pulse">
+                </div>
+
+                <img src="./assets/image/Hero.png" alt="AI Dashboard Preview"
+                    class="relative rounded-2xl shadow-2xl border border-gray-800 w-full max-w-md mx-auto md:max-w-full">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features" class="py-32 px-6 bg-dark2 relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute -top-20 -left-20 w-96 h-96 bg-primary/10 blur-3xl rounded-full"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-primaryDark/10 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto text-center mb-20 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold">
+                Not Just Beautiful.
+                <span class="text-primary">Built to Convert.</span>
+            </h2>
+            <p class="text-gray-400 mt-6 text-lg max-w-2xl mx-auto">
+                Every section is strategically structured to turn visitors into paying users.
+            </p>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10 relative z-10">
+
+            <!-- Card 1 -->
+            <div
+                class="group bg-gradient-to-b from-dark to-dark2 p-[1px] rounded-3xl transition duration-500 hover:scale-105">
+                <div
+                    class="bg-dark p-10 rounded-3xl border border-gray-800 group-hover:border-primary/50 transition duration-500 h-full">
+
+                    <div
+                        class="w-14 h-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary text-2xl mb-6">
+                        ⚡
+                    </div>
+
+                    <h3 class="text-2xl font-semibold mb-4">
+                        Strategic Copy Structure
+                    </h3>
+
+                    <p class="text-gray-400 leading-relaxed">
+                        Problem → AI Solution → Use Cases → Demo → Pricing → FAQ.
+                        Built to psychologically guide users toward action.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="group bg-gradient-to-b from-dark to-dark2 p-[1px] rounded-3xl transition duration-500 hover:scale-105">
+                <div
+                    class="bg-dark p-10 rounded-3xl border border-gray-800 group-hover:border-primary/50 transition duration-500 h-full">
+
+                    <div
+                        class="w-14 h-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary text-2xl mb-6">
+                        🚀
+                    </div>
+
+                    <h3 class="text-2xl font-semibold mb-4">
+                        Fast Deployment
+                    </h3>
+
+                    <p class="text-gray-400 leading-relaxed">
+                        Deploy to Vercel, Netlify or any hosting in minutes.
+                        No backend setup. No complicated configuration.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="group bg-gradient-to-b from-dark to-dark2 p-[1px] rounded-3xl transition duration-500 hover:scale-105">
+                <div
+                    class="bg-dark p-10 rounded-3xl border border-gray-800 group-hover:border-primary/50 transition duration-500 h-full">
+
+                    <div
+                        class="w-14 h-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary text-2xl mb-6">
+                        🎯
+                    </div>
+
+                    <h3 class="text-2xl font-semibold mb-4">
+                        Solo-Founder Friendly
+                    </h3>
+
+                    <p class="text-gray-400 leading-relaxed">
+                        Clean Tailwind structure. No bloated code.
+                        Built for builders who want speed, clarity and control.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROBLEM ================= -->
+    <section class="py-28 px-6 bg-gradient-to-b from-dark2 to-dark relative overflow-hidden">
+
+        <!-- Background Glow -->
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 blur-[120px] rounded-full">
+        </div>
+
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Your AI Tool Is Smart.
+                <span class="text-primary">Your Landing Page Isn’t.</span>
+            </h2>
+
+            <p class="text-gray-400 max-w-2xl mx-auto mb-16">
+                You spent weeks building your AI product.
+                But when it’s time to launch… everything falls apart.
+            </p>
+
+            <div class="grid md:grid-cols-4 gap-8">
+
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:-translate-y-2 transition duration-300">
+                    <div class="text-3xl mb-4">😵</div>
+                    <p class="text-gray-300 font-medium">Blank screen syndrome</p>
+                </div>
+
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:-translate-y-2 transition duration-300">
+                    <div class="text-3xl mb-4">📋</div>
+                    <p class="text-gray-300 font-medium">Copying random SaaS sites</p>
+                </div>
+
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:-translate-y-2 transition duration-300">
+                    <div class="text-3xl mb-4">🧩</div>
+                    <p class="text-gray-300 font-medium">Weak positioning</p>
+                </div>
+
+                <div
+                    class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:-translate-y-2 transition duration-300">
+                    <div class="text-3xl mb-4">📉</div>
+                    <p class="text-gray-300 font-medium">Low conversions</p>
+                </div>
+
+            </div>
+
+            <div class="mt-16 bg-dark2 p-10 rounded-3xl border border-gray-800 max-w-3xl mx-auto">
+                <p class="text-2xl font-semibold text-primary">
+                    Your product deserves a launch page that converts.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= USE CASES ================= -->
+    <section class="py-28 px-6 relative">
+
+        <!-- Glow -->
+        <div class="absolute right-0 top-1/3 w-[500px] h-[500px] bg-primary/10 blur-[120px] rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto text-center relative z-10 mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold">
+                Perfect For These
+                <span class="text-primary">AI Products</span>
+            </h2>
+            <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                Whether you're building a small AI tool or the next big SaaS,
+                this template adapts to your product.
+            </p>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 relative z-10">
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">AI Chatbots</h3>
+                <p class="text-gray-400">
+                    Showcase your AI assistant, demo flows, and convert visitors into active users.
+                </p>
+            </div>
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">GPT-Based Tools</h3>
+                <p class="text-gray-400">
+                    Position your product as a productivity multiplier with clear benefit-driven sections.
+                </p>
+            </div>
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">AI Automation SaaS</h3>
+                <p class="text-gray-400">
+                    Explain workflows, integrations, and ROI in a simple, high-converting layout.
+                </p>
+            </div>
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">AI API Products</h3>
+                <p class="text-gray-400">
+                    Perfect for developer-focused launches with documentation-style sections.
+                </p>
+            </div>
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">Student SaaS Projects</h3>
+                <p class="text-gray-400">
+                    Look like a funded startup without hiring designers or agencies.
+                </p>
+            </div>
+
+            <div
+                class="bg-dark p-8 rounded-2xl border border-gray-800 hover:border-primary hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300">
+                <h3 class="text-xl font-semibold text-primary mb-4">Indie Hacker Builds</h3>
+                <p class="text-gray-400">
+                    Launch faster, validate ideas quicker, and focus on building your product.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =================  PRICING ================= -->
+    <section id="pricing" class="py-32 px-6 relative">
+
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-extrabold">
+                One-Time Investment. Unlimited Launches.
+            </h2>
+
+            <p class="text-gray-400 mt-4">
+                Pay once. Launch unlimited AI products.
+            </p>
+
+            <!-- Important clarification -->
+            <p class="text-sm text-gray-500 mt-3">
+                (Example pricing layout included in this template)
+            </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto relative">
+
+            <!-- Glow Background -->
+            <div class="absolute -inset-2 bg-gradient-to-r from-primary/30 to-primaryDark/20 blur-3xl rounded-3xl">
+            </div>
+
+            <!-- Card -->
+            <div
+                class="relative bg-gradient-to-b from-dark2 to-dark p-8 md:p-14 rounded-3xl border border-primary/30 shadow-2xl hover:scale-[1.02] transition duration-500">
+
+                <!-- Badge -->
+                <div
+                    class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-dark px-6 py-2 rounded-full text-sm font-bold shadow-lg">
+                    🔥 Example Pricing Card
+                </div>
+
+                <h3 class="text-3xl font-bold mb-6 mt-6">
+                    AI Tool Launch Template
+                </h3>
+
+                <!-- Price -->
+                <div class="mb-8">
+                    <p class="text-gray-500 line-through text-xl">$79</p>
+                    <p class="text-5xl md:text-6xl font-extrabold text-primary">$29</p>
+                    <p class="text-sm text-gray-400 mt-2">
+                        Example limited-time launch pricing layout
+                    </p>
+                </div>
+
+                <!-- Features -->
+                <ul class="space-y-4 text-gray-300 text-left max-w-md mx-auto mb-10">
+                    <li class="flex items-center gap-3">
+                        <span class="text-primary">✔</span> Full Source Code
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-primary">✔</span> Commercial Use
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-primary">✔</span> Free Lifetime Updates
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-primary">✔</span> Instant Download
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-primary">✔</span> No Subscription
+                    </li>
+                </ul>
+
+                <!-- CTA -->
+                <a href="#" class="block w-full text-center bg-gradient-to-r from-primary to-primaryDark 
+                       text-dark px-12 py-5 rounded-2xl text-lg font-bold 
+                       hover:scale-105 transition duration-300 shadow-xl shadow-primary/40">
+                    🚀 Example CTA Button
+                </a>
+
+                <!-- Trust Signals -->
+                <div class="mt-6 text-sm text-gray-500 space-y-2 text-center">
+                    <p>✔ 30-Day Money-Back Guarantee</p>
+                    <p>✔ Secure Payment • Instant Access</p>
+                </div>
+
+                <!-- Clear disclaimer -->
+                <p class="text-xs text-gray-600 mt-6 text-center">
+                    * All pricing content shown above is demo content for preview purposes only.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="py-32 px-6 bg-dark2 relative overflow-hidden">
+
+        <!-- Glow Background -->
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 blur-[120px] rounded-full">
+        </div>
+
+        <div class="max-w-6xl mx-auto text-center mb-20 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold">
+                Loved by AI Founders Worldwide
+            </h2>
+            <p class="text-gray-400 mt-4">
+                Builders who launched faster with this template.
+            </p>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 relative z-10">
+
+            <!-- Testimonial 1 -->
+            <div class="bg-dark p-8 rounded-3xl border border-gray-800 
+                    hover:border-primary hover:shadow-xl hover:shadow-primary/20 
+                    transition duration-300">
+
+                <!-- Stars -->
+                <div class="flex gap-1 text-primary mb-4 text-lg">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-300 mb-6 leading-relaxed">
+                    “I launched my GPT tool in 2 days using this template.
+                    It looks like a funded startup.”
+                </p>
+
+                <!-- Profile -->
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/100?img=12" class="w-12 h-12 rounded-full border-2 border-primary">
+
+                    <div>
+                        <p class="font-semibold text-primary">Arjun Patel</p>
+                        <p class="text-sm text-gray-500">AI SaaS Founder</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-dark p-8 rounded-3xl border border-gray-800 
+                    hover:border-primary hover:shadow-xl hover:shadow-primary/20 
+                    transition duration-300">
+
+                <div class="flex gap-1 text-primary mb-4 text-lg">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-300 mb-6 leading-relaxed">
+                    “The copy structure alone increased my conversion rate by 32%.
+                    This template is insanely well thought out.”
+                </p>
+
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/100?img=32" class="w-12 h-12 rounded-full border-2 border-primary">
+
+                    <div>
+                        <p class="font-semibold text-primary">Neha Shah</p>
+                        <p class="text-sm text-gray-500">Indie Hacker</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="bg-dark p-8 rounded-3xl border border-gray-800 
+                    hover:border-primary hover:shadow-xl hover:shadow-primary/20 
+                    transition duration-300">
+
+                <div class="flex gap-1 text-primary mb-4 text-lg">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-300 mb-6 leading-relaxed">
+                    “Worth way more than $29. Saved me weeks of design time.
+                    I’d easily pay $79 for this.”
+                </p>
+
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/100?img=45" class="w-12 h-12 rounded-full border-2 border-primary">
+
+                    <div>
+                        <p class="font-semibold text-primary">Rahul Mehta</p>
+                        <p class="text-sm text-gray-500">AI Automation Builder</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="py-32 px-6 bg-dark2 relative overflow-hidden">
+
+        <!-- Background Glow -->
+        <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-primary/10 blur-3xl rounded-full">
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center mb-20 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold">
+                Frequently Asked Questions
+            </h2>
+            <p class="text-gray-400 mt-4">
+                Everything you need to know before launching.
+            </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto space-y-6 relative z-10">
+
+            <!-- Item -->
+            <div
+                class="faq-item border border-gray-800 rounded-2xl p-6 bg-dark hover:border-primary transition duration-300">
+                <button class="faq-toggle flex justify-between items-center w-full text-left font-semibold text-lg">
+                    <span>Do I need advanced coding skills?</span>
+                    <span class="faq-icon text-primary text-2xl transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                    <p class="text-gray-400 mt-4">
+                        No. Basic HTML editing knowledge is enough.
+                        Everything is clean, structured, and easy to customize.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div
+                class="faq-item border border-gray-800 rounded-2xl p-6 bg-dark hover:border-primary transition duration-300">
+                <button class="faq-toggle flex justify-between items-center w-full text-left font-semibold text-lg">
+                    <span>Can I use this for client projects?</span>
+                    <span class="faq-icon text-primary text-2xl transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                    <p class="text-gray-400 mt-4">
+                        Yes. Commercial usage is included.
+                        Build unlimited landing pages for your clients.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div
+                class="faq-item border border-gray-800 rounded-2xl p-6 bg-dark hover:border-primary transition duration-300">
+                <button class="faq-toggle flex justify-between items-center w-full text-left font-semibold text-lg">
+                    <span>Can I customize branding & colors?</span>
+                    <span class="faq-icon text-primary text-2xl transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                    <p class="text-gray-400 mt-4">
+                        100% customizable using Tailwind CSS.
+                        Change colors, fonts, spacing, layout — everything.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =================  CTA ================= -->
+    <section class="py-36 px-6 text-center relative overflow-hidden bg-dark">
+
+        <!-- Background Gradient Glow -->
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primaryDark/10"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto">
+
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-8 leading-tight">
+                Stop Overthinking.
+                <br>
+                <span class="text-primary">Launch Your AI Tool This Week.</span>
+            </h2>
+
+            <p class="text-gray-400 text-lg mb-10">
+                Your competitors are shipping.
+                <br>
+                Don’t let your landing page slow you down.
+            </p>
+
+            <a href="#" class="block w-full sm:inline-block sm:w-auto bg-gradient-to-r from-primary to-primaryDark 
+            px-14 py-6 rounded-2xl text-lg font-bold text-dark 
+            hover:scale-110 hover:shadow-2xl hover:shadow-primary/40 
+            transition duration-300">
+                🚀 Get the AI Micro-SaaS Launch Template
+            </a>
+
+            <p class="text-gray-500 text-sm mt-6">
+                One-time payment. Lifetime access. No subscription.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================  FOOTER ================= -->
+    <footer class="bg-dark border-t border-gray-800  pt-14 md:pt-20 pb-10 px-6">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+
+            <!-- Brand -->
+            <div>
+                <h3 class="text-2xl font-bold text-primary mb-4">
+                    AI Launch
+                </h3>
+                <p class="text-gray-400 mb-6">
+                    Premium landing page template built for serious AI founders
+                    who want users — not just traffic.
+                </p>
+
+                <a href="#" class="inline-block bg-gradient-to-r from-primary to-primaryDark 
+                text-dark px-6 py-3 rounded-xl font-semibold 
+                hover:scale-105 transition duration-300 shadow-lg shadow-primary/30">
+                    🚀 Get Template
+                </a>
+            </div>
+
+            <!-- Product -->
+            <div>
+                <h4 class="font-semibold text-light mb-4">Product</h4>
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-primary transition">Features</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Pricing</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Live Demo</a></li>
+                    <li><a href="#" class="hover:text-primary transition">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources -->
+            <div>
+                <h4 class="font-semibold text-light mb-4">Resources</h4>
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-primary transition">Documentation</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Support</a></li>
+                    <li><a href="#" class="hover:text-primary transition">License</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Updates</a></li>
+                </ul>
+            </div>
+
+            <!-- Social -->
+            <div>
+                <h4 class="font-semibold text-light mb-4">Connect</h4>
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-primary transition">Twitter / X</a></li>
+                    <li><a href="#" class="hover:text-primary transition">LinkedIn</a></li>
+                    <li><a href="#" class="hover:text-primary transition">GitHub</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Email</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-gray-800 mt-16 pt-8 text-center">
+
+            <p class="text-gray-500 text-sm">
+                © 2026 AI Launch Template. All rights reserved.
+            </p>
+
+            <p class="text-gray-600 text-xs mt-2">
+                Built for AI founders who ship fast ⚡
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JS ================= -->
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll("#mobileMenu a").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll(".faq-toggle").forEach(button => {
+            button.addEventListener("click", () => {
+
+                const item = button.closest(".faq-item");
+                const content = item.querySelector(".faq-content");
+                const icon = item.querySelector(".faq-icon");
+
+                const isOpen = content.style.maxHeight;
+
+                document.querySelectorAll(".faq-content").forEach(c => c.style.maxHeight = null);
+                document.querySelectorAll(".faq-icon").forEach(i => i.textContent = "+");
+
+                if (!isOpen) {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.textContent = "−";
+                }
+            });
+        });
+
+        // Navbar shrink on scroll
+        window.addEventListener("scroll", () => {
+            const nav = document.querySelector("nav");
+            if (window.scrollY > 50) {
+                nav.classList.add("py-2");
+                nav.classList.remove("py-4");
+            } else {
+                nav.classList.add("py-4");
+                nav.classList.remove("py-2");
+            }
+        });
+    </script>
+    <!-- Mobile Sticky CTA -->
+    <div class="fixed bottom-0 left-0 w-full bg-dark border-t border-gray-800 p-4 md:hidden z-50">
+        <a href="#pricing" class="block w-full bg-gradient-to-r from-primary to-primaryDark 
+              text-dark py-4 rounded-xl font-bold text-center shadow-lg">
+            🚀 Get Template – $29
+        </a>
+    </div>
+</body>
+
+</html>
